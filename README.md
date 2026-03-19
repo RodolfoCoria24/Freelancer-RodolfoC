@@ -12,7 +12,7 @@ https://freelancer-rodolfocoria.netlify.app/
 - Grid
 
 ## 📸 Vista previa
-![Preview](img/preview-freelancer)
+![Preview](img/preview-freelancer.jpeg)
 
 ## 📌 Características
 - Diseño moderno y limpio
